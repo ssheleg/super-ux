@@ -1,3 +1,26 @@
+## v0.69.0 and v0.69.1: AT-17, no devaluation in public text (2026-11-28)
+
+- **Objective.** The owner's rule of 2026-11-28 14:22 UTC (Fabric CEO board request 976e4a2f, thread 83bd53d8;
+  agents database R54, R33 O32, D-115) as the copywriting catalogue's marker AT-17, checked by Copylot.
+- **Done.** `ai-tells.md` AT-17 (row and section, English and Russian forms, fix, exceptions, stealth note),
+  copywriting Non-negotiables and the Cursor rule (PR #70, `65b92c6`, tag `v0.69.0`); the exceptions found while
+  porting the check into Copylot (PR #71, `ad65da1`, tag `v0.69.1`). Gates run alone: `test/validate.py` OK (5774),
+  `test/brand_lint_test.py` OK (227), `docs/ux/lint.py` OK, `docs/brand/lint.py` 0 errors; one planted red.
+- **Family channel.** sshlg-skills 1.92.8 pins super-ux 0.69.1 (ssheleg/sshlg-skills#380, `7fd1639`, tag `v1.92.8`);
+  this machine's installs carry 0.69.1 (copywriting `ai-tells.md` sha256 `64122891...`).
+- **Blocked by a person's gate.** Hosted Actions refuse every run: the GitHub account is locked for billing. Both
+  PRs were merged under the order's billing-lock clause (ruleset bypass added for the merge and removed at once,
+  the saved ruleset compared equal). Release runs for `v0.69.0`, `v0.69.1` and sshlg-skills `v1.92.8` failed
+  without starting: npm still serves super-ux 0.68.0 and sshlg-skills 1.92.7.
+- **Paused.** The owner's order 3f99aea9 (2026-11-28 15:33 UTC) puts every resource on the Fabric major release;
+  the Fabric CEO paused this work at 17:40 UTC. The copy rule meanwhile holds through the agents base's outbound
+  gate (R54).
+- **Resume point (after the pause lifts).** (1) When billing is restored: re-run the release workflows of
+  super-ux `v0.69.1` (and `v0.69.0`) and sshlg-skills `v1.92.8`, confirm `npm view super-ux version` reads
+  0.69.1. (2) Copylot: branch `feat/at-17-devaluation` of copylot-agent carries the rule; its handoff names the
+  next steps. (3) Optional: a `brand_lint.py` check for AT-17 over the string registry (not built; Copylot is the
+  engine).
+
 ## v0.68.0: the action map and the novice walk (2026-11-23)
 
 - **Objective.** The operator's order of 2026-11-23 00:47 (request dcc725be): screens that are beautiful and
