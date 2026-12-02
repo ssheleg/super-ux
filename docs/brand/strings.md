@@ -34,9 +34,11 @@ requires.
 | menu.intro | super-ux: scenario-driven UI development. Select what to install:\n | bin/super-ux.js:412 | SCN-001 | agreed | copy |
 | menu.nothing | Nothing selected | bin/super-ux.js:428 | SCN-003 | agreed | copy |
 | prompt.cursor.dir | Cursor rules, project directory [.]:  | bin/super-ux.js:439 | SCN-006 | agreed | copy |
-| routers.offer.1 | \nTo have these skills apply by default in every project, add the\n | bin/super-ux.js:481 | SCN-012 | agreed | copy |
-| routers.offer.2 | family's routing block to your agent's global instructions:\n\n | bin/super-ux.js:482 | SCN-012 | agreed | copy |
-| routers.offer.command |   npx --yes sshlg-skills routers --member super-ux\n | bin/super-ux.js:483 | SCN-012 | agreed | copy |
+| routers.offer.1 | \nRouting block not written here (${why}). To have these skills apply by default in every\n | bin/super-ux.js:592 | SCN-012 | agreed | copy |
+| routers.offer.2 | project, add the family's routing block to your agent's global instructions:\n\n | bin/super-ux.js:593 | SCN-012 | agreed | copy |
+| routers.offer.command |   npx --yes sshlg-skills routers --member super-ux\n | bin/super-ux.js:594 | SCN-012 | agreed | copy |
+| routers.offer.why.none | no installed sshlg-skills launcher | bin/super-ux.js:600 | SCN-012 | agreed | copy |
+| routers.offer.why.failed | the launcher did not finish | bin/super-ux.js:604 | SCN-012 | agreed | copy |
 | help.exit.refused |   3 refused: the super-ux PLUGIN is installed in this home, and the skills | bin/super-ux.js:81 | SCN-014 | agreed | copy |
 | refuse.shadow | refused: super-ux is already ${found}.\n | bin/super-ux.js:230 | SCN-016 | agreed | copy |
 | refuse.shadow.found.json |          (declared in ~/.claude/plugins/installed_plugins.json) | bin/super-ux.js:227 | SCN-016 | agreed | copy |
