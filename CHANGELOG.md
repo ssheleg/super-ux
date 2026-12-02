@@ -1,3 +1,17 @@
+## 0.69.3 (2026-12-02): the installer's routing step runs the installed launcher with node, never npm
+
+Fabric CEO order 698, problem register 77e4cd503bdd. `offerRouters()` spawned `npx --no-install sshlg-skills routers
+--member super-ux` at the end of every install. In a fresh HOME, which is how installer tests drive it, that is a cold
+npm that asks the registry for the launcher and gives up; on 2026-12-02 about 15:18 UTC the same call in task-pipeline,
+run by parallel suites, was a storm on the Mac Studio (load 231 on 16 cores), fixed there in task-pipeline 1.121.1.
+
+Now the step runs the launcher's own installed copy with node (`~/.sshlg-skills/launcher/<version>-<digest>`, the newest
+with `.complete`; `SSHLG_SKILLS_LAUNCHER` names one), never npm and never the network. It prints the command instead when
+no copy is installed, when the machine's load per core is above `SSHLG_SKILLS_ROUTERS_MAX_LOAD` (default 1.5, W), or when
+`SSHLG_SKILLS_NO_ROUTERS` is set. The installer is importable (`require.main` guard) so the step can be tested alone.
+Test: `test/offer_routers_test.js` (5 cases, a recording `npx` on PATH proves no call; red on the previous main), in
+`npm test`.
+
 ## 0.69.1 (2026-11-28): AT-17 names the exceptions its checker found
 
 Porting AT-17 into Copylot (board request 976e4a2f) showed four texts the 0.69.0 forms held that devalue nothing.
