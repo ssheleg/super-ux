@@ -1,3 +1,9 @@
+## 0.69.2 (2026-12-02): the X link opens the profile, not the follow dialog
+
+- **README's link to @sshlg93 is the profile itself.** It pointed at `x.com/intent/follow`, which
+  opens X's follow dialog instead of the profile; it now points at https://x.com/sshlg93, with the
+  visible text unchanged. Owner order of 2026-12-02, relayed by the Fabric CEO. Nothing else changes.
+
 ## 0.69.1 (2026-11-28): AT-17 names the exceptions its checker found
 
 Porting AT-17 into Copylot (board request 976e4a2f) showed four texts the 0.69.0 forms held that devalue nothing.

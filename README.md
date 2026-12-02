@@ -16,7 +16,7 @@ Ask: `Design the cancellation flow and every state that proves it works.`
 
 **[Detailed docs →](https://skills.sshlg.me/skills/super-ux/)**
 
-**[Docs, and every skill →](https://skills.sshlg.me/)** · [this skill's page](https://skills.sshlg.me/skills/super-ux/) · [follow @sshlg93 on X](https://x.com/intent/follow?screen_name=sshlg93)
+**[Docs, and every skill →](https://skills.sshlg.me/)** · [this skill's page](https://skills.sshlg.me/skills/super-ux/) · [follow @sshlg93 on X](https://x.com/sshlg93)
 
 Loads in **DeepSeek Harness** (`dsh`) with **no plugin to write**: it reads the
 Agent Skills standard directly and scans `~/.agents/skills`, which is where

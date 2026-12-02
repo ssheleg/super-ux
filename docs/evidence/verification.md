@@ -8,6 +8,15 @@ tick beside it.
 `Watched` values: `planted` (a defect was introduced and the check caught it,
 in this run), `observed` (it caught a real defect at some point), `never`.
 
+## Release candidate: v0.69.2: the X link opens the profile, not the follow dialog (2026-12-02)
+
+Branch `fix/x-profile-link`, owner order of 2026-12-02 relayed by the Fabric CEO.
+
+| REQ | What changes | Evidence | Watched |
+|---|---|---|---|
+| XL-1 | README's link to @sshlg93 points at `https://x.com/sshlg93`, not `x.com/intent/follow`; the visible text is unchanged | `git grep -n intent/follow` prints nothing | never |
+| XL-2 | 0.69.2 in the four version places and `SKILL-CARD.md` | `validate_manifests` green | never |
+
 ## Release candidate: v0.69.1: AT-17 names the exceptions its checker found (2026-11-28)
 
 Branch `fix/at-17-exceptions`, from porting AT-17 into Copylot (board request 976e4a2f).
