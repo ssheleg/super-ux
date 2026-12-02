@@ -8,6 +8,15 @@ tick beside it.
 `Watched` values: `planted` (a defect was introduced and the check caught it,
 in this run), `observed` (it caught a real defect at some point), `never`.
 
+## Release candidate: v0.69.4: the X link opens the profile, not the follow dialog (2026-12-02)
+
+Branch `fix/x-profile-link`, owner order of 2026-12-02 relayed by the Fabric CEO.
+
+| REQ | What changes | Evidence | Watched |
+|---|---|---|---|
+| XL-1 | README's link to @sshlg93 points at `https://x.com/sshlg93`, not `x.com/intent/follow`; the visible text is unchanged | `git grep -n 'https://x\.com/intent'` prints nothing | never |
+| XL-2 | 0.69.4 in the four version places and `SKILL-CARD.md` | `validate_manifests` green | never |
+
 ## Release candidate: v0.69.3: the installer's routing step never starts npm (2026-12-02)
 
 Branch `fix/routers-no-npx` (Fabric CEO order 698, problem register 77e4cd503bdd). 0.69.2 is held by open PR #74.
