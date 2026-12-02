@@ -8,6 +8,15 @@ tick beside it.
 `Watched` values: `planted` (a defect was introduced and the check caught it,
 in this run), `observed` (it caught a real defect at some point), `never`.
 
+## Release candidate: v0.69.3: the installer's routing step never starts npm (2026-12-02)
+
+Branch `fix/routers-no-npx` (Fabric CEO order 698, problem register 77e4cd503bdd). 0.69.2 is held by open PR #74.
+
+| REQ | What changes | Evidence | Watched |
+|---|---|---|---|
+| ROUTERS-1 | `offerRouters()` runs the installed launcher copy with node, never npx; no copy, load above the line or `SSHLG_SKILLS_NO_ROUTERS` print the command | `node test/offer_routers_test.js`: 5 ok with a recording `npx` on PATH | planted (red on the previous main: `npx was called: --no-install sshlg-skills routers --member super-ux`) |
+| ROUTERS-2 | 0.69.3 in the four version places and `SKILL-CARD.md` | `validate_manifests` green | never |
+
 ## Release candidate: v0.69.1: AT-17 names the exceptions its checker found (2026-11-28)
 
 Branch `fix/at-17-exceptions`, from porting AT-17 into Copylot (board request 976e4a2f).
