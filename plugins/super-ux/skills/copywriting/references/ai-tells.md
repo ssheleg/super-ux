@@ -305,8 +305,8 @@ sentence with no clean positive form is left out, not reworded into a promise.
 |---|---|
 | "Android is not ready yet." | "Android is in development and coming soon." or nothing |
 | "We can't export to PDF." | leave it out, or "PDF export is in development and coming soon." |
-| «Оплата картой пока не готова.» | «Оплата картой в разработке, скоро будет.» или ничего |
-| «У нас пока нет тёмной темы.» | не упоминать, или «Тёмная тема в разработке, скоро будет.» |
+| «Оплата картой пока не готова.» | «Оплата картой в разработке, скоро будет.» or nothing |
+| «У нас пока нет тёмной темы.» | leave it out, or «Тёмная тема в разработке, скоро будет.» |
 | "It is not possible to pay twice." | "You pay once." (a legitimate negative, said positively) |
 
 **What is not this marker.**
