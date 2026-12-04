@@ -8,6 +8,12 @@ tick beside it.
 `Watched` values: `planted` (a defect was introduced and the check caught it,
 in this run), `observed` (it caught a real defect at some point), `never`.
 
+## Release candidate: v0.69.5: system documentation in English (2026-12-04)
+
+Order 72185b98, the family's English-docs row. Evidence on the candidate tree: `python3 tools/lang/cyrillic_scan.py check .`
+exits 0 (fabric-workspace counted 100 living lines on 2026-12-03); 0.69.5 in every version place
+(4 files); the repository's `validate` workflow runs on the release PR in Forgejo.
+
 ## Release candidate: v0.69.4: the X link opens the profile, not the follow dialog (2026-12-02)
 
 Branch `fix/x-profile-link`, owner order of 2026-12-02 relayed by the Fabric CEO.
